@@ -1,0 +1,25 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-name="ESPN Deportes" group-title="Deportes",ESPN Deportes
+https://espndeportes.akamaized.net/hls/live/2035284/espndeportes/index.m3u8
+
+#EXTINF:-1 tvg-name="Teledeporte" group-title="Deportes",Teledeporte (España)
+https://rtvelivestream.akamaized.net/rtvesec/teledeporte_main_dvr.m3u8
+
+#EXTINF:-1 tvg-name="Gol Play" group-title="Deportes",Gol Play
+https://streaming-live.goltelevision.com/golplay.m3u8
+
+#EXTINF:-1 tvg-name="TUDN" group-title="Deportes",TUDN (variante)
+https://linear-311.frequency.stream/311/hls/master/playlist.m3u8
+
+#EXTINF:-1 tvg-name="TyC Sports" group-title="Deportes",TyC Sports
+https://live-tycsports.akamaized.net/tycsports/index.m3u8
+
+#EXTINF:-1 tvg-name="TV Pública Deportes" group-title="Deportes",TV Pública Deportes
+https://tvpublica-lh.akamaihd.net/i/tvpublica_1@500248/master.m3u8
+
+#EXTINF:-1 tvg-name="LaLiga Inside" group-title="Deportes",LaLiga Inside
+https://laligatv-lh.akamaihd.net/i/laligatv_1@356055/master.m3u8
+
+#EXTINF:-1 tvg-name="Red Bull TV" group-title="Deportes",Red Bull TV Español
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
